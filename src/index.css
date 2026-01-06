@@ -1,0 +1,13 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10pt; /* pt->Pixel points */
+    background-color: #050505;
+    color: #ffffff;
+}
+
+#root {
+    height: 100%;
+}

@@ -1,0 +1,104 @@
+.app{
+    height: 100%;
+    overflow: auto;
+}
+
+.app .profile{
+    width: 800px;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+}
+
+.app .profile img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.app .profile .info{
+    margin-left: 50px;
+    width: 400px;
+}
+
+.app .profile .info .name{
+    font-size: 20pt;
+    margin-bottom: 10px;
+}
+
+.app .profile .info .role{
+    font-size: 10pt;
+    color: grey;
+    margin-bottom: 20px;
+}
+
+.app .profile .info .bio{
+    margin-bottom: 15px;
+}
+
+.app .profile .info button{
+    border: none;
+    border-radius: 4px;
+    margin-right: 10px;
+    padding: 5px;
+}
+
+.app .profile .info .follow{
+    width: 85px;
+    cursor: pointer;
+}
+
+.app .profile .info .message{
+    width: 85px;
+    background: #050505;
+    border: 1px solid #2f2a2a;
+    color: #fff;
+    cursor: pointer;
+}
+
+.app .status{
+    width: 800px;
+    height: 100px;
+    margin: 20px auto;
+    padding: 20px;
+    border-top: 1px solid grey;
+    border-bottom: 1px solid grey;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.app .status .info{
+    text-align: center;
+}
+
+.app .status .info .value{
+    font-size: 16pt;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.app .status .info .label{
+    font-size: 8pt;
+    color: grey;
+}
+
+@media(max-width: 768px){
+    .app{
+        padding: 10px;
+        width: calc(100% - 20px);
+    }
+    .app .profile{
+        width: 100%;
+        flex-direction: column;
+    }
+    .app .profile .info{
+        margin-left: 0;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .app .status{
+       width: 100%; 
+    }
+}
